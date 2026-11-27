@@ -1231,7 +1231,7 @@ const PasswordLab = ({ darkMode }) => {
     setPwd(pick() + "-" + pick() + "-" + pick() + "-" + num);
 
   return (
-    <div className={`rounded-2xl border p-5 sm:p-6 ${darkMode ? 'bg-slate-900/90 border-cyan-500/30' : 'bg-white border-slate-200 shadow-sm'}`}>
+    <div className={"rounded-2xl border p-5 sm:p-6 " + (darkMode ? "bg-slate-900/90 border-slate-800" : "bg-white border-slate-200")}>
       <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
         <div className="flex items-center gap-2.5">
           <div className="p-2 rounded-lg bg-cyan-500/15 text-cyan-400">
