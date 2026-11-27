@@ -1228,7 +1228,7 @@ const PasswordLab = ({ darkMode }) => {
     const words = ['glacier', 'velvet', 'falcon', 'orbit', 'cactus', 'lantern', 'quartz', 'harbor', 'nebula', 'cobalt', 'cipher', 'summit'];
     const pick = () => words[Math.floor(Math.random() * words.length)];
     const num = Math.floor(10 + Math.random() * 89);
-    setPwd(`${pick()}-${pick()}-${pick()}-${num}`);
+    setPwd(pick() + "-" + pick() + "-" + pick() + "-" + num);
 
   return (
     <div className={`rounded-2xl border p-5 sm:p-6 ${darkMode ? 'bg-slate-900/90 border-cyan-500/30' : 'bg-white border-slate-200 shadow-sm'}`}>
